@@ -4,7 +4,7 @@
     "company": "Medra",
     "description": "incoming: robotics for autonomous biology labs",
     "details": [
-      "Incoming Member of Technical Staff intern for Winter 2027, working on robots that run biology experiments from start to finish so scientists spend less time pipetting."
+      "Incoming for Winter 2027: building robots that run biology experiments from start to finish, so scientists spend less time pipetting."
     ],
     "website": "https://medra.ai",
     "logo": "/assets/logos/medra.png",
@@ -16,9 +16,11 @@
   {
     "title": "Research Assistant",
     "company": "UWaterloo",
-    "description": "distributed coordination for mobile robot networks",
+    "description": "trajectory tracking, fiducial mapping, and quadrotors",
     "details": [
-      "Research assistant at CAMS-Lab in Waterloo's Mechanical and Mechatronics Engineering department, working on distributed coordination for mobile robots."
+      "Built the lab's first ROS 2/Gazebo simulator and a trajectory controller for its rovers, then ran it on a real DJI RoboMaster S1.",
+      "Deployed an adaptive estimator that maps fiducial markers from a moving rover to within 4cm of motion capture.",
+      "Repaired and brought up a PX4 quadrotor, then connected it to ROS 2 through a Raspberry Pi and held position within 6cm in simulation."
     ],
     "website": "https://uwaterloo.ca/cooperative-adaptive-mechatronic-systems-lab/",
     "logo": "/assets/logos/uwaterloo.webp",
@@ -32,8 +34,8 @@
     "company": "WATonomous",
     "description": "humanoid rl and autonomous vehicle prediction",
     "details": [
-      "Training humanoid robots to play badminton, which means tracking the shuttle and committing to a swing in under a second.",
-      "Before that, I wrote concurrent C++/ROS 2 prediction software for EVE, Waterloo's student-built autonomous car, which cut safety incidents by 3x."
+      "Trained humanoid robots to play badminton, tracking the shuttle and committing to a swing in under a second.",
+      "Built prediction software for EVE, Waterloo's student-built autonomous car, cutting safety incidents by 3x."
     ],
     "website": "https://watonomous.ca",
     "logo": "/assets/logos/watonomous.jpg",
@@ -43,9 +45,9 @@
         "media": "/assets/demos/watonomous-humanoid.mp4",
         "caption": "Badminton Receive Policy",
         "text": [
-          "Built the badminton receive environment in mjlab on MuJoCo Warp, with shuttle aerodynamics, EKF shuttle tracking, and the same arm URDF the real hardware uses.",
-          "Trained a PPO teacher on privileged state, distilled it into a student that only sees noisy perception, and fine-tuned the student with an asymmetric actor-critic.",
-          "That raised the hit rate from 76.6% to 98.8% of serves, with 78% returned over the net."
+          "Built a badminton simulation with realistic shuttle flight, shuttle tracking, and the real robot arm's model.",
+          "Trained a teacher policy on perfect information, then distilled it into a student that only sees noisy perception.",
+          "Raised the hit rate from 76.6% to 98.8% of serves, returning 78% over the net."
         ],
         "printOrder": 2
       },
@@ -53,9 +55,9 @@
         "media": "/assets/demos/watonomous.mp4",
         "caption": "EVE Prediction Pipelines",
         "text": [
-          "Wrote concurrent C++/ROS 2 software for perception and planning on EVE, the autonomous car built by Waterloo's student design team.",
-          "Fast-inference models predicting what other road users will do cut safety incidents by 3x.",
-          "Also connected those models to the perception, world modelling, planning, and action nodes, and maintained the Docker environments so the stack builds the same way everywhere."
+          "Wrote concurrent C++/ROS 2 software for EVE, the autonomous car built by Waterloo's student design team.",
+          "Built fast models that predict what other road users will do, cutting safety incidents by 3x.",
+          "Connected those models to perception, planning, and control, and kept the Docker environments reproducible."
         ],
         "printOrder": 6
       }
@@ -70,9 +72,9 @@
     "company": "moss",
     "description": "autonomy, cv pipelines, and reliability for agbots",
     "details": [
-      "Built a C++/ROS 2 autonomy stack for agricultural rovers end to end, covering sensor integration, planning, and control on two robot platforms.",
-      "Fusing RTK with odometry and syncing sensors to the microsecond for real-time SLAM kept the mean follow error under 20cm across 500m of autonomous testing.",
-      "Also wrote a Rust pipeline that generates synthetic point clouds at over 4M points per second for training computer vision models."
+      "Built a C++/ROS 2 autonomy stack for agricultural rovers end to end, from sensors to planning and control, on two robot platforms.",
+      "Kept the mean follow error under 20cm across 500m of autonomous testing by fusing RTK with odometry and syncing sensors to the microsecond.",
+      "Wrote a Rust generator that produces labelled synthetic point clouds at over 4M points per second to train computer vision models."
     ],
     "website": "https://moss.ag",
     "logo": "/assets/logos/moss.webp",
@@ -82,8 +84,8 @@
         "media": "/assets/demos/moss-autonomy.mp4",
         "caption": "Autonomous Row Following",
         "text": [
-          "Built a C++/ROS 2 autonomy stack for agricultural rovers end to end, covering sensor integration, planning, and control on two robot platforms.",
-          "Fusing RTK with odometry and syncing sensors to the microsecond for real-time SLAM kept the mean follow error under 20cm across 500m of autonomous testing."
+          "Built a C++/ROS 2 autonomy stack for agricultural rovers end to end, from sensors to planning and control, on two robot platforms.",
+          "Kept the mean follow error under 20cm across 500m of autonomous testing by fusing RTK with odometry and syncing sensors to the microsecond."
         ],
         "printOrder": 3
       },
@@ -91,18 +93,18 @@
         "media": "/assets/demos/moss-synthetic.webp",
         "caption": "Synthetic Pointcloud Pipeline",
         "text": [
-          "Only about 50K of 3M real orchard LiDAR scans were labelled, so I wrote a Rust generator to make labelled training data instead.",
-          "It grows procedural apple trees through a PyO3 bridge to The Grove, plants them in rows on shaped terrain with trellises and ground cover, and simulates LiDAR returns at over 4M points per second.",
-          "Every point is labelled as tree, trunk, or background with an instance ID, and each generated block comes with a streaming COPC viewer."
+          "Wrote a Rust generator for labelled training data, since only about 50K of 3M real orchard LiDAR scans had labels.",
+          "Built a Rust-Python bridge to grow procedural apple trees, planted them in orchard rows, and simulated LiDAR at over 4M points per second.",
+          "Labelled every point as tree, trunk, or background, with a streaming 3D viewer for each generated block."
         ],
         "printOrder": 4
       },
       {
         "caption": "Reliability",
         "text": [
-          "Wrote Ansible playbooks and flashing scripts that take NVIDIA Jetsons from factory-new to ready for the field.",
-          "Helped build the OTA system that updates the whole fleet at once from a pinned release.",
-          "Also built a hardware test harness that checks each kit, including sensor bringup, recording a full mission, and handling sensor dropouts."
+          "Wrote Ansible playbooks and flashing scripts that take NVIDIA Jetsons from factory-new to field-ready.",
+          "Helped build an OTA system that updates the whole fleet at once from a pinned release.",
+          "Built a hardware test harness that checks each kit's sensors, records a full mission, and handles sensor dropouts."
         ]
       }
     ],

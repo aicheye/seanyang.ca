@@ -3,9 +3,9 @@
     "title": "Spidey & Armie",
     "description": "3d twin that steers a real robot",
     "details": [
-      "My team of four built a live 3D model of a robot table at Hack the North 2026, and clicking anywhere in it sends a real four-legged robot walking to that spot.",
-      "If obstacles block every path, a robot arm picks the robot up and carries it over them.",
-      "I worked on tracking and navigation: a C++ camera tracker running on a QNX Raspberry Pi, object detection with MobileSAM, and path planning."
+      "Built a live 3D model of a robot table with a team of four at Hack the North 2026, where clicking anywhere sends a real quadruped walking there.",
+      "Added a fallback where a robot arm lifts the robot over obstacles that block every path.",
+      "Built the tracking and navigation: a C++ camera tracker on a QNX Raspberry Pi, object detection, and path planning."
     ],
     "github": "https://github.com/aicheye/HTN26",
     "media": "/assets/demos/spidey-armie.mp4",
@@ -16,9 +16,9 @@
     "title": "swarm_ws",
     "description": "robotic swarm maze exploration",
     "details": [
-      "Four robots explore procedurally generated mazes together without a central coordinator, and they finish 7.5x faster than a single robot.",
-      "A geodesic Voronoi partition of the shared map gives each robot the area it can reach fastest, so they don't all go after the same unexplored corner.",
-      "It's four ROS 2 packages with a state machine per robot, running across seven Docker services, simulated in Gazebo and visualized live in Foxglove."
+      "Coordinated four robots to explore procedurally generated mazes without a central coordinator, finishing 7.5x faster than one robot.",
+      "Split the shared map so each robot takes the area it can reach fastest, instead of all chasing the same unexplored corner.",
+      "Built four ROS 2 packages across seven Docker services, simulated in Gazebo and visualized live in Foxglove."
     ],
     "github": "https://github.com/RRohan4/swarm_ws",
     "media": "/assets/demos/swarm_ws.mp4",
@@ -29,9 +29,9 @@
     "title": "CRusTTY",
     "description": "tui c interpreter from scratch",
     "details": [
-      "A C interpreter and debugger written from scratch in Rust, with a hand-written recursive-descent parser and a terminal UI that shows the stack and heap while a program runs.",
-      "It saves a snapshot after every statement, so you can step backward through a program as well as forward.",
-      "It's open source with over 50 stars, and GitHub Actions runs the tests, builds, and releases."
+      "Wrote a C interpreter and debugger from scratch in Rust, with a terminal UI that shows the stack and heap as a program runs.",
+      "Added reverse stepping by saving a snapshot after every statement.",
+      "Open-sourced it to over 50 GitHub stars, with CI that tests, builds, and releases every change."
     ],
     "github": "https://github.com/aicheye/crustty",
     "media": "/assets/demos/crustty.mp4",
@@ -41,9 +41,9 @@
     "title": "Wunder RNN Challenge",
     "description": "top 5% market prediction model",
     "details": [
-      "A Transformer model in PyTorch for the Wunderlab ML Challenge that predicts the next step of noisy financial sequences 1000 steps long.",
-      "Using sinusoidal and learnable positional encodings together picked up long-range patterns better than either one did alone.",
-      "It scored a mean R² of 0.396 against an average of 0.309, which put it in the top 5% of more than 3000 entrants."
+      "Built a Transformer model in PyTorch to predict the next step of noisy financial sequences for the Wunderlab ML Challenge.",
+      "Combined two kinds of positional encoding to capture long-range patterns better than either alone.",
+      "Placed in the top 5% of 3000+ entrants with a mean R² of 0.396 against an average of 0.309."
     ],
     "github": "https://github.com/aicheye/wundernn",
     "media": "/assets/demos/wundernn.webp",
@@ -54,9 +54,9 @@
     "title": "aicheye's Combat Tagging",
     "description": "minecraft mod w/ 1k+ downloads",
     "details": [
-      "A Fabric server mod that stops players from logging out to escape a fight.",
-      "Tagged players can't use ender pearls, god apples, or elytra, and anyone who disconnects anyway comes back with less health and absorption.",
-      "A boss bar shows how long the tag lasts and tagged players get a red nametag, and every rule can be changed in the config."
+      "Built a Fabric server mod that stops players from logging out to escape a fight.",
+      "Blocked escape items for tagged players and penalized anyone who disconnects anyway.",
+      "Added a boss-bar timer, red nametags, and a config for every rule."
     ],
     "github": "https://github.com/aicheye/combat-tag",
     "media": "/assets/demos/combat-tag.webp",
@@ -66,9 +66,9 @@
     "title": "Bucket",
     "description": "intuitive student dashboard",
     "details": [
-      "A dashboard for Waterloo students to track their courses and grades, which imports course outlines and marks directly from D2L.",
-      "All the data is stored in the browser with IndexedDB, so there's no account to make and no database on a server.",
-      "The server only parses the HTML and PDFs during an import."
+      "Built a dashboard for Waterloo students to track courses and grades, importing outlines and marks straight from D2L.",
+      "Stored all data in the browser, so there's no account to make and no database on a server.",
+      "Kept the server to parsing imported HTML and PDFs only."
     ],
     "github": "https://github.com/aicheye/bucket",
     "media": "/assets/demos/bucket.webp",
@@ -78,9 +78,9 @@
     "title": "ezp2p Arcade",
     "description": "p2p serverless minigames",
     "details": [
-      "Multiplayer browser games that run without a game server.",
-      "Players connect directly over WebRTC DataChannels and swap offers, answers, and ICE candidates through a lobby code, so there's no lobby database either.",
-      "Each player's moves apply locally right away and get sent to the other player with sequence numbers, so both games stay in the same state."
+      "Built multiplayer browser games that run without a game server.",
+      "Connected players directly over WebRTC through a lobby code, so there's no lobby database either.",
+      "Kept both players' games in sync by applying moves locally and sending them with sequence numbers."
     ],
     "github": "https://github.com/aicheye/ezp2p",
     "media": "/assets/demos/ezp2p.webp",
