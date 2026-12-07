@@ -16,7 +16,7 @@
   {
     "title": "Research Assistant",
     "company": "UWaterloo",
-    "description": "trajectory tracking, fiducial mapping, and quadrotors",
+    "description": "rover control, fiducial mapping, and drones",
     "details": [
       "Built the lab's first ROS 2/Gazebo simulator and a trajectory controller for its rovers, then ran it on a real DJI RoboMaster S1.",
       "Deployed an adaptive estimator that maps fiducial markers from a moving rover to within 4cm of motion capture.",
@@ -27,7 +27,37 @@
     "location": "Waterloo, ON",
     "technologies": ["ROS 2", "C++", "Python"],
     "dates": ["2026.9", "Present"],
-    "current": true
+    "current": true,
+    "media": "/assets/demos/cams-tracking.webp",
+    "pages": [
+      {
+        "media": "/assets/demos/cams-tracking.webp",
+        "caption": "Rover Trajectory Tracking",
+        "text": [
+          "Built the lab's first ROS 2/Gazebo simulator for its rovers, with a live web UI and a safe-area cutoff.",
+          "Wrote a controller that tracks any smooth path within the rover's turning limits.",
+          "Ran the same controller on a real DJI RoboMaster S1 using motion capture."
+        ]
+      },
+      {
+        "media": "/assets/demos/cams-fiducial.webp",
+        "caption": "Fiducial Surveying",
+        "text": [
+          "Deployed an adaptive estimator that finds where a rover's camera and the room's ArUco markers are, while the rover drives.",
+          "Built the pipeline on a real rover: marker detection, camera calibration for five rovers, clock sync, and motion-capture ground truth.",
+          "Mapped both markers to within 4cm of motion capture online, and within 1cm in a batch fit of the same drive."
+        ]
+      },
+      {
+        "media": "/assets/demos/cams-quadrotor.mp4",
+        "caption": "Quadrotor Bring-up",
+        "text": [
+          "Repaired a PX4 quadrotor, replacing a damaged ESC, then calibrated and tuned it to a tethered hover.",
+          "Connected it to ROS 2 through an onboard Raspberry Pi and armed it from a laptop over the lab network.",
+          "Fed motion capture into PX4 to take off, hold position within 6cm, and land in simulation."
+        ]
+      }
+    ]
   },
   {
     "title": "Robotics SWE",

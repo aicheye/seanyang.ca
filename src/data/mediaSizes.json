@@ -1,46 +1,16 @@
 {
-  "/assets/demos/bucket.webp": [
-    1200,
-    871
-  ],
-  "/assets/demos/combat-tag.webp": [
-    1200,
-    599
-  ],
-  "/assets/demos/crustty.mp4": [
-    800,
-    488
-  ],
-  "/assets/demos/ezp2p.webp": [
-    1200,
-    770
-  ],
-  "/assets/demos/moss-autonomy.mp4": [
-    960,
-    540
-  ],
-  "/assets/demos/moss-synthetic.webp": [
-    1200,
-    812
-  ],
-  "/assets/demos/spidey-armie.mp4": [
-    1440,
-    540
-  ],
-  "/assets/demos/swarm_ws.mp4": [
-    800,
-    432
-  ],
-  "/assets/demos/watonomous-humanoid.mp4": [
-    1280,
-    748
-  ],
-  "/assets/demos/watonomous.mp4": [
-    800,
-    522
-  ],
-  "/assets/demos/wundernn.webp": [
-    1200,
-    912
-  ]
+  "/assets/demos/bucket.webp": [1200, 871],
+  "/assets/demos/cams-fiducial.webp": [1200, 526],
+  "/assets/demos/cams-quadrotor.mp4": [960, 540],
+  "/assets/demos/cams-tracking.webp": [1200, 750],
+  "/assets/demos/combat-tag.webp": [1200, 599],
+  "/assets/demos/crustty.mp4": [800, 488],
+  "/assets/demos/ezp2p.webp": [1200, 770],
+  "/assets/demos/moss-autonomy.mp4": [960, 540],
+  "/assets/demos/moss-synthetic.webp": [1200, 812],
+  "/assets/demos/spidey-armie.mp4": [1440, 540],
+  "/assets/demos/swarm_ws.mp4": [800, 432],
+  "/assets/demos/watonomous-humanoid.mp4": [1280, 748],
+  "/assets/demos/watonomous.mp4": [800, 522],
+  "/assets/demos/wundernn.webp": [1200, 912]
 }
