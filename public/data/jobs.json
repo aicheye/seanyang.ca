@@ -26,8 +26,8 @@
     "logo": "/assets/logos/uwaterloo.webp",
     "location": "Waterloo, ON",
     "technologies": ["ROS 2", "C++", "Python"],
-    "dates": ["2026.9", "Present"],
-    "current": true,
+    "dates": ["2026.9", "2026.12"],
+    "current": false,
     "media": "/assets/demos/cams-tracking.webp",
     "pages": [
       {
@@ -94,8 +94,8 @@
     ],
     "location": "Waterloo, ON",
     "technologies": ["Python", "PyTorch", "mjlab", "C++", "ROS 2"],
-    "dates": ["2025.9", "Present"],
-    "current": true
+    "dates": ["2025.9", "2026.12"],
+    "current": false
   },
   {
     "title": "Perception Engineering Intern",
