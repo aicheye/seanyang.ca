@@ -15,20 +15,20 @@
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
-    "@vercel/functions": "^3.12.1",
+    "@vercel/functions": "^4.0.0",
     "@vercel/speed-insights": "^2.1.1",
-    "next": "^16.5.0",
+    "next": "^16.5.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-icons": "^5.7.0",
     "react-loading-skeleton": "^3.5.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "typescript": "~7.0.2"
   },
   "overrides": {
